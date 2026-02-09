@@ -1,0 +1,30 @@
+QPushButton {
+    background-color: #1f2a44;
+    color: white;
+
+    font-size: 22px;          /* ⬆ bigger text */
+    font-weight: bold;
+
+    padding: 24px;            /* ⬆ finger-friendly */
+    min-height: 72px;         /* ⬆ large tap target */
+
+    border-radius: 18px;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #2e3d63;
+}
+
+QPushButton:pressed {
+    background-color: #162033;
+}
+
+/* EXIT button standout */
+QPushButton[text="❌ Exit"] {
+    background-color: #7f1d1d;
+}
+
+QPushButton[text="❌ Exit"]:hover {
+    background-color: #991b1b;
+}

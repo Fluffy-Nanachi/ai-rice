@@ -1,0 +1,7 @@
+numpy<2.0
+opencv-python
+Pillow
+tensorflow-lite-runtime
+PyQt5
+pygame
+reportlab

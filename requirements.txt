@@ -1,0 +1,18 @@
+# Core numerical (MUST stay < 2.0)
+numpy<2.0
+
+# Computer vision
+opencv-python
+Pillow
+
+# Deep learning (desktop / laptop)
+tensorflow==2.13.0
+
+# Desktop GUI
+PyQt5
+
+# Audio (scan music)
+pygame
+
+# PDF report generation
+reportlab
